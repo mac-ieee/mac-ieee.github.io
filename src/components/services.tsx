@@ -1,5 +1,6 @@
-import { Card, CardHeader, CardIcon, CardTitle, CardDescription } from "@/components/ui/card";
+import { Card, CardHeader, CardIcon, CardTitle } from "@/components/ui/card";
 import { SectionHeader } from "@/components/ui/badge";
+import { MarkdownDescription } from "@/components/markdown-description";
 import { services } from "@/data/services";
 
 export function Services() {
@@ -21,7 +22,7 @@ export function Services() {
                                 <CardIcon>{service.icon}</CardIcon>
                                 <CardTitle>{service.title}</CardTitle>
                             </CardHeader>
-                            <CardDescription>{service.description}</CardDescription>
+                            <MarkdownDescription>{service.description}</MarkdownDescription>
                         </Card>
                     ))}
                 </div>

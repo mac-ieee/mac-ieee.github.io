@@ -1,0 +1,39 @@
+name: Add a Chapter
+description: Request a chapter listing on the IEEE McMaster website.
+title: "[Add a Chapter] "
+labels: [good first issue]
+assignees: []
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please provide the fields used by `src/data/chapter.ts`: `name`, `title`, `description`, and `icon`.
+  - type: input
+    id: name
+    attributes:
+      label: Full chapter or society name
+      placeholder: ex. IEEE Computer Society
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Display title
+      placeholder: ex. Computer Chapter
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Markdown-style paragraphs and lists are supported.
+    validations:
+      required: true
+  - type: input
+    id: icon
+    attributes:
+      label: Icon or emoji
+      placeholder: ex. 💻
+    validations:
+      required: true

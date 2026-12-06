@@ -1,5 +1,6 @@
-import { Card, CardHeader, CardIcon, CardTitle, CardDescription } from "@/components/ui/card";
+import { Card, CardHeader, CardIcon, CardTitle } from "@/components/ui/card";
 import { SectionHeader, Badge } from "@/components/ui/badge";
+import { MarkdownDescription } from "@/components/markdown-description";
 import { chapters } from "@/data/chapter";
 
 export function Chapters() {
@@ -26,7 +27,7 @@ export function Chapters() {
                                     </Badge>
                                 </div>
                             </CardHeader>
-                            <CardDescription>{chapter.description}</CardDescription>
+                            <MarkdownDescription>{chapter.description}</MarkdownDescription>
                         </Card>
                     ))}
                 </div>

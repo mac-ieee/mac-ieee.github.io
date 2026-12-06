@@ -24,7 +24,9 @@ export function Team() {
                             <Badge variant="role" size="sm" className="mb-4">
                                 {member.role}
                             </Badge>
-                            <p className="text-[#536471] text-sm leading-relaxed">{member.bio}</p>
+                            {member.graduationDate && (
+                                <p className="mt-3 text-xs text-[#536471]">Expected graduation: {member.graduationDate}</p>
+                            )}
                         </Card>
                     ))}
                 </div>
