@@ -2,7 +2,7 @@ export interface Member {
     initials: string;
     name: string;
     role: string;
-    bio: string;
+    graduationDate?: string;
 }
 
 export const members: Member[] = [
@@ -10,24 +10,24 @@ export const members: Member[] = [
         initials: "AP",
         name: "Aum Patel",
         role: "Computer Chapter Chair",
-        bio: "Building innovative things.",
+        graduationDate: "April 2028",
     },
     {
         initials: "AD",
         name: "Aditya Rao",
         role: "Executive & Web Master",
-        bio: "Building innovative things.",
+        graduationDate: "April 2028",
     },
     {
         initials: "CS",
         name: "Cynthia Sun",
         role: "Secretary and Lab Technician",
-        bio: "Building innovative things.",
+        graduationDate: "2027",
     },
     {
         initials: "JC",
         name: "Joey Coifman",
         role: "Micrcontroller/Microprocessor Team Lead",
-        bio: "Building innovative things.",
+        graduationDate: "April 2030",
     }
 ]

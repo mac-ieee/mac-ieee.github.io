@@ -10,7 +10,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        You will need to add information of the following:
+        Please provide the fields used by `src/data/team.ts`: `initials`, `name`, `role`, and `graduationDate`.
+  - type: input
+    id: initials
+    attributes:
+      label: Initials
+      description: Initials shown in the member avatar.
+      placeholder: ex. JD
+    validations:
+      required: true
   - type: input
     id: name
     attributes:
@@ -19,27 +27,16 @@ body:
     validations:
       required: true
   - type: input
-    id: macId
+    id: graduationDate
     attributes:
-      label: Mac ID
-      placeholder: ex. johndoe@mcmaster.ca
-    validations:
-      required: true
-  - type: input
-    id: yearOfEntry
-    attributes:
-      label: Year of Entry in McMaster
-    validations:
-      required: true
-  - type: input
-    id: graduationYear
-    attributes:
-      label: Expected Graduation Year and Month in McMaster
+      label: Expected Graduation Date
+      description: Month and year when known; year only is fine if the month is unknown.
+      placeholder: ex. April 2028
     validations:
       required: false
   - type: input
-    id: roles
+    id: role
     attributes:
-      label: Roles at IEEE McMaster Student Club
+      label: Role at IEEE McMaster Student Branch
     validations:
       required: true

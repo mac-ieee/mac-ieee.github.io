@@ -1,0 +1,32 @@
+name: Add a Service
+description: Request a service listing on the IEEE McMaster website.
+title: "[Add a Service] "
+labels: [good first issue]
+assignees: []
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please provide the fields used by `src/data/services.ts`: `icon`, `title`, and `description`.
+  - type: input
+    id: icon
+    attributes:
+      label: Icon or emoji
+      placeholder: ex. 🔧
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Service title
+      placeholder: ex. Hardware Rental
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Markdown-style paragraphs and ordered or unordered lists are supported.
+    validations:
+      required: true

@@ -1,0 +1,54 @@
+name: Add an Event
+description: Request an event listing on the IEEE McMaster website.
+title: "[Add an Event] "
+labels: [good first issue]
+assignees: []
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please provide the fields used by `src/data/events.ts`: `image`, `title`, `description`, `date`, `location`, and optional `time`.
+  - type: input
+    id: image
+    attributes:
+      label: Event image or emoji
+      description: The current event cards use an emoji.
+      placeholder: ex. 🎉
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Event title
+      placeholder: ex. Intro to Robotics Workshop
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Markdown-style paragraphs and lists are supported.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      placeholder: ex. March 15, 2027
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      placeholder: ex. ITB 141 (IEEE Lab)
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: Time (optional)
+      placeholder: ex. 6:00–8:00 PM
+    validations:
+      required: false
