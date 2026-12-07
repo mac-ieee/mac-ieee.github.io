@@ -1,6 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { SectionHeader, Badge } from "@/components/ui/badge";
 import { members } from "@/data/team";
+import Link from "next/link";
 
 export function Team() {
     return (
@@ -24,11 +25,13 @@ export function Team() {
                             <Badge variant="role" size="sm" className="mb-4">
                                 {member.role}
                             </Badge>
-                            {member.graduationDate && (
-                                <p className="mt-3 text-xs text-[#536471]">Expected graduation: {member.graduationDate}</p>
-                            )}
                         </Card>
                     ))}
+                </div>
+                <div className="mt-10 text-center">
+                    <Link href="/past-executives" className="inline-flex items-center gap-2 text-sm font-semibold text-[#00629B] hover:underline">
+                        View past executives <span aria-hidden="true">→</span>
+                    </Link>
                 </div>
             </div>
         </section>

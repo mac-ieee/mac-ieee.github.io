@@ -1,10 +1,14 @@
 'use client';
 
 import { useScrollSpy, useHeaderScroll } from "@/hooks/useScrollSpy";
+import { usePathname } from "next/navigation";
 
 export function Header() {
     const activeSection = useScrollSpy(['about', 'chapters', 'events', 'services', 'team', 'contact'], 100);
     const isScrolled = useHeaderScroll(50);
+    const pathname = usePathname();
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+    const sectionHref = (section: string) => pathname === "/" ? `#${section}` : `${basePath}/#${section}`;
 
     const navLinkClass = (section: string) => {
         const baseClass = "text-[#536471] no-underline font-medium text-[0.9375rem] px-4 py-2 rounded-lg transition-all duration-200 ease-[cubic-bezier(0.4,0,0.2,1)] relative";
@@ -32,12 +36,13 @@ export function Header() {
                     </div>
                 </a>
                 <ul className="flex gap-1 list-none items-center">
-                    <li><a href="#about" className={navLinkClass('about')}>About</a></li>
-                    <li><a href="#chapters" className={navLinkClass('chapters')}>Chapters</a></li>
-                    <li><a href="#events" className={navLinkClass('events')}>Events</a></li>
-                    <li><a href="#services" className={navLinkClass('services')}>Services</a></li>
-                    <li><a href="#team" className={navLinkClass('team')}>Team</a></li>
-                    <li><a href="#contact" className={navLinkClass('contact')}>Contact</a></li>
+                    <li><a href={sectionHref('about')} className={navLinkClass('about')}>About</a></li>
+                    <li><a href={sectionHref('chapters')} className={navLinkClass('chapters')}>Chapters</a></li>
+                    <li><a href={sectionHref('events')} className={navLinkClass('events')}>Events</a></li>
+                    <li><a href={sectionHref('services')} className={navLinkClass('services')}>Services</a></li>
+                    <li><a href={sectionHref('team')} className={navLinkClass('team')}>Team</a></li>
+                    <li><a href={`${basePath}/past-executives`} className={navLinkClass('past-executives')}>Past Execs</a></li>
+                    <li><a href={sectionHref('contact')} className={navLinkClass('contact')}>Contact</a></li>
                     <li>
                         <a
                             href="https://discord.com/channels/871533024133644299/1277755119684947988"

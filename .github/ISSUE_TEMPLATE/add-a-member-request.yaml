@@ -10,7 +10,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please provide the fields used by `src/data/team.ts`: `initials`, `name`, `role`, and `graduationDate`.
+        Please provide the fields used by `src/data/team.ts`: `initials`, `name`, and `role`.
   - type: input
     id: initials
     attributes:
@@ -26,14 +26,6 @@ body:
       placeholder: ex. John Doe
     validations:
       required: true
-  - type: input
-    id: graduationDate
-    attributes:
-      label: Expected Graduation Date
-      description: Month and year when known; year only is fine if the month is unknown.
-      placeholder: ex. April 2028
-    validations:
-      required: false
   - type: input
     id: role
     attributes:
