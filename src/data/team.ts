@@ -18,7 +18,7 @@ export const members: Member[] = [
     {
         initials: "CS",
         name: "Cynthia Sun",
-        role: "Secretary and Lab Technician",
+        role: "Branch Chair & Lab Technician",
     },
     {
         initials: "JC",
