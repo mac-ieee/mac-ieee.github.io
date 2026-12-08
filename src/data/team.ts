@@ -45,7 +45,7 @@ const executive = (name: string, role: string): Member => ({
 // Historical names and roles are transcribed from the IEEE Hamilton roster
 // pages saved in the project root. Placeholder names (TBD/TBA/???) are omitted.
 export const executiveYears: ExecutiveYear[] = [
-    { year: "2026", members },
+    { year: "2026–2027", members },
     {
         year: "2024–2025",
         members: [
